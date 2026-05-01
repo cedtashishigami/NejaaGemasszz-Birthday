@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday, Nejaa Gemasszz 🌸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Serif+KR:wght@300;400&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ✦ MUSIC PLAYER -->
+  <div class="music-bar" id="musicBar">
+    <div class="music-icon" id="musicToggle" onclick="toggleMusic()" title="Play/Pause">
+      <span id="musicIcon">▶</span>
+    </div>
+    <div class="music-info">
+      <span class="song-title" id="songTitle">Loading...</span>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+    <audio id="bgMusic" loop>
+      <source src="music/song.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <!-- ✦ HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="petals-container" id="petals"></div>
+    <div class="hero-content">
+      <p class="pre-title">— for the girl who holds my whole heart —</p>
+      <h1 class="hero-title">
+        <span class="line1">Happy</span>
+        <span class="line2">Birthday</span>
+        <span class="line3">Nejaa Gemasszz 🌸</span>
+      </h1>
+      <p class="hero-date">2 Mei 2006 · Turning 19</p>
+      <div class="scroll-hint">↓ scroll down xob↓</div>
+    </div>
+    <div class="hero-deco left">✦</div>
+    <div class="hero-deco right">✦</div>
+  </section>
+
+  <!-- ✦ INTRO LETTER -->
+  <section class="letter-section">
+    <div class="letter-wrapper">
+      <div class="letter-card">
+        <div class="letter-top">
+          <span class="kpop-tag">🎵 Tulus · Jatuh Suka 💕</span>
+        </div>
+        <p class="letter-text">
+          Hai, <span class="highlight">Gemasszz</span>… 💕<br><br>
+          You probably never imagined that a simple <em>KKL</em> ke Jogja, Bali, dan Bromo 
+          adalah awal bagaimana aku begitu penasaran dengan digicam dan rasa spageti yang kamu bawa. Dan aku juga nggak nyangka, dari yang tadinya kita 
+          <em>gatau siapa jir</em> di kampus, tiba-tiba jadi orang yang paling aku cari tiap hari asek....<br><br>
+          Semua dimulai dari sebuah burger yang awalnya aku beri di <strong>Brits Hotel Legian, Bali</strong> —
+          it was my clumsy, terrified way of saying: <em>"I want to know you more."</em><br><br>
+          Dan sekarang, di hari yang paling spesial ini, hari ulang tahunmu — yang sebelumnya aku tidak tahu dan bahkan belum terlalu peduli untuk merayakannya,
+          aku mau bilang: <span class="highlight">terima kasih sudah ada</span>, 
+          terima kasih sudah mau dikenal, terima kasih sudah jadi kamu. 
+          You make every ordinary day feel like a K-drama scene I never want to skip.🌸 Walau K-drama yang gue tonton cuma squid game.
+        </p>
+        <p class="letter-sign">— With all my love 💌</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✦ MEMORIES SECTION -->
+  <section class="memories-section">
+    <div class="section-header">
+      <h2>Our <em>Little</em> Story</h2>
+      <p class="section-sub">Walau kita baru kenal, tapi ku rasa udah lumayan banyak storynya.✨</p>
+    </div>
+
+    <div class="memories-grid">
+
+      <!-- Memory 1 -->
+      <div class="memory-card" data-aos="fade-up">
+        <div class="memory-img-wrap">
+          <img src="photos/photo1.jpeg" alt="Bali moment" loading="lazy">
+          <div class="memory-overlay">
+            <span>🍔 Brits Hotel Legian, Bali</span>
+          </div>
+        </div>
+        <div class="memory-caption">
+          <h3>Aku Mawu Burger</h3>
+          <p>Berawal dari kebingungan mau makan apa pada malam itu, dan pada akhirnya burger kupilih sebagai opsi untuk menutup rasa lapar sekligus membuka cerita baru tentang kita berdua.</p>
+          <span class="memory-tag">First of Bali</span>
+        </div>
+      </div>
+
+      <!-- Memory 2 -->
+      <div class="memory-card" data-aos="fade-up" style="animation-delay:.15s">
+        <div class="memory-img-wrap">
+          <img src="photos/photo2.jpeg" alt="Bromo moment" loading="lazy">
+          <div class="memory-overlay">
+            <span>🌺 Edelweiss, Bromo</span>
+          </div>
+        </div>
+        <div class="memory-caption">
+          <h3>Bunga Edelweiss</h3>
+          <p>Di tengah kabut dan dinginnya Bromo, aku beri kamu seikat bunga edelweiss yang ku beli dari ibu-ibu yang bingung mencari uang kembalian.</p>
+          <span class="memory-tag">Edelweiss from Bromo</span>
+        </div>
+      </div>
+
+      <!-- Memory 3 -->
+      <div class="memory-card" data-aos="fade-up" style="animation-delay:.30s">
+        <div class="memory-img-wrap">
+          <img src="photos/photo3.jpeg" alt="Bromo photo together" loading="lazy">
+          <div class="memory-overlay">
+            <span>📸 Us at Bromo</span>
+          </div>
+        </div>
+        <div class="memory-caption">
+          <h3>Foto Bareng di Bromo</h3>
+          <p>Foto ini awal dari cerita kita. Sempat bingung awalnya, tapi aku berusaha untuk berani memintamu (yaa walaupun akhirnya dibantu chyytra hehe) 
+          dan pada akhirnya berhasil juga kan.</p>
+          <span class="memory-tag">Bromo Mountain</span>
+        </div>
+      </div>
+
+      <!-- Memory 4 -->
+      <div class="memory-card" data-aos="fade-up" style="animation-delay:.45s">
+        <div class="memory-img-wrap">
+          <img src="photos/photo4.jpeg" alt="Another memory" loading="lazy">
+          <div class="memory-overlay">
+            <span>💕 Us</span>
+          </div>
+        </div>
+        <div class="memory-caption">
+          <h3>Nejaa Kentang</h3>
+          <p>Every photo with you is a screenshot of happiness that I never want to lose.</p>
+          <span class="memory-tag">Love You Xob</span>
+        </div>
+      </div>
+
+      <!-- Memory 5 — NADA -->
+      <div class="memory-card nada-card" data-aos="fade-up" style="animation-delay:.60s">
+        <div class="memory-img-wrap">
+          <img src="photos/photo5.jpeg" alt="Nada" loading="lazy">
+          <div class="memory-overlay">
+            <span>🎂 Nada (Ayam)</span>
+          </div>
+        </div>
+        <div class="memory-caption">
+          <h3>Happy Birthday Nada! 🎉</h3>
+          <p>Special shoutout buat Nada — sohib nejaa — 
+          yang ternyata lahir di hari, bulan, dan tahun yang sama!.
+          Semoga kalian berdua selalu bahagia dan sukses bareng yh. Jangan sering bercandaan.</p>
+          <span class="memory-tag">Ikan Bakar Aroma</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ✦ PLACES WE LOVE -->
+  <section class="places-section">
+    <div class="section-header">
+      <h2>Your <em>Favorite</em> Places</h2>
+      <p class="section-sub">Tempat-tempat favorit Nejaa Gemasszz</p>
+    </div>
+    <div class="places-grid">
+      <div class="place-card">
+        <div class="place-icon">☕</div>
+        <h3>Bien Caffe</h3>
+        <p>Basecamp gank MAN agaknya.</p>
+      </div>
+      <div class="place-card">
+        <div class="place-icon">🌿</div>
+        <h3>Lapangan Samber</h3>
+        <p>Mau beli pancong yang pake gula.</p>
+      </div>
+      <div class="place-card">
+        <div class="place-icon">🧋</div>
+        <h3>Kopi Kenangan</h3>
+        <p>Its gonna be ur favorite place. Karena dia udah berani sendiri katanya.</p>
+      </div>
+    </div>
+     <p class="places-note">Oiya Glace House lupa dimasukin</p>
+      <p class="places-note">—Mungkin masi banyak tempat favoritnya, tapi aku belum tau hehe..—</p>
+  </section>
+
+  <!-- ✦ KPOP SECTION -->
+  <section class="kpop-section">
+    <div class="kpop-inner">
+      <div class="kpop-text">
+        <span class="kpop-badge">Haechan & Seventeen</span>
+        <h2>To My Hecan Girl</h2>
+        <p>
+          You know what? <em>You bring that same energy to my life.</em><br>
+          You're my favorite "idol", nggak perlu spotlight,
+          because you already shine on your own. 🌟
+        </p>
+        <div class="kpop-badges">
+          <span>🎤 SEVENTEEN</span>
+          <span>🌙 Haechan (gue)</span>
+        </div>
+      </div>
+      <div class="kpop-deco">
+        <div class="diamond-ring">💎</div>
+        <div class="star-ring">⭐</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✦ CLOSING WISH -->
+  <section class="wish-section">
+    <div class="wish-content">
+      <div class="candle-row">🕯️🎂🕯️</div>
+      <h2>Make a Wish, Nejaa 🌸</h2>
+      <p class="wish-text">
+        Di hari yang paling spesial ini — 2 Mei 2026 —<br>
+        Aku doain kamu: sehat selalu, bahagia terus,<br>
+        sukses kedepannya, dikelilingi orang-orang yang sayang kamu,<br>
+        dan semoga kamu selalu punya alasan untuk tersenyum tiap hari.<br><br>
+        <em>And most importantly… I hope I get to be by your side through all of it.</em> 💕
+      </p>
+      <div class="wish-tagline">
+        Happy 19th Birthday, My Love (Aamiiin)✨<br>
+        <small>Neyza Eka Prima Azzahra · 2 Mei 2006 </small>
+      </div>
+    </div>
+    <div class="confetti-container" id="confetti"></div>
+  </section>
+
+  <!-- ✦ FOOTER -->
+  <footer class="site-footer">
+    <p>Made with 💖 especially for you · 2 Mei 2026</p>
+    <p class="footer-small">Hosted with love on Vercel 🚀</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
